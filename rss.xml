@@ -1,4 +1,300 @@
-<?xml version="1.0" encoding="UTF-8"?><rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>Blade&apos;s Blog</title><description>Welcome :D</description><link>https://blade520.com/</link><language>zh_TW</language><item><title>系統程式 Week 2</title><link>https://blade520.com/posts/system-programming/sysprog-w2/</link><guid isPermaLink="true">https://blade520.com/posts/system-programming/sysprog-w2/</guid><description>系統程式第二週：系統程式的定義、計算機架構與 SIC</description><pubDate>Mon, 21 Sep 2026 00:00:00 GMT</pubDate><content:encoded>&lt;h2&gt;Topics Today&lt;/h2&gt;
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>Blade&apos;s Blog</title><description>Welcome :D</description><link>https://blade520.com/</link><language>zh_TW</language><item><title>113-2 密碼學導論 Abstract Algebra</title><link>https://blade520.com/posts/crypto/abstract-algebra/</link><guid isPermaLink="true">https://blade520.com/posts/crypto/abstract-algebra/</guid><pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate><content:encoded>&lt;h2&gt;群環體比較&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;群：閉合、結合、單位、逆元&lt;/li&gt;
+&lt;li&gt;阿貝爾群：（群）＋交換律&lt;/li&gt;
+&lt;li&gt;環：一為阿貝爾群、二滿足閉合性跟結合律&lt;/li&gt;
+&lt;li&gt;體：（環）＋二有逆元&lt;/li&gt;
+&lt;/ul&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;結構&lt;/th&gt;
+&lt;th&gt;閉合性&lt;/th&gt;
+&lt;th&gt;結合律&lt;/th&gt;
+&lt;th&gt;交換律&lt;/th&gt;
+&lt;th&gt;單位元&lt;/th&gt;
+&lt;th&gt;逆元&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;群&lt;/td&gt;
+&lt;td&gt;V&lt;/td&gt;
+&lt;td&gt;V&lt;/td&gt;
+&lt;td&gt;&lt;/td&gt;
+&lt;td&gt;V&lt;/td&gt;
+&lt;td&gt;V&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;阿貝爾群&lt;/td&gt;
+&lt;td&gt;V&lt;/td&gt;
+&lt;td&gt;V&lt;/td&gt;
+&lt;td&gt;V&lt;/td&gt;
+&lt;td&gt;V&lt;/td&gt;
+&lt;td&gt;V&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;環(op2)&lt;/td&gt;
+&lt;td&gt;V&lt;/td&gt;
+&lt;td&gt;V&lt;/td&gt;
+&lt;td&gt;&lt;/td&gt;
+&lt;td&gt;&lt;/td&gt;
+&lt;td&gt;&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Commutative&amp;lt;br&amp;gt;Ring&lt;/td&gt;
+&lt;td&gt;V&lt;/td&gt;
+&lt;td&gt;V&lt;/td&gt;
+&lt;td&gt;V&lt;/td&gt;
+&lt;td&gt;&lt;/td&gt;
+&lt;td&gt;&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Ring with&amp;lt;br&amp;gt;Identity&lt;/td&gt;
+&lt;td&gt;V&lt;/td&gt;
+&lt;td&gt;V&lt;/td&gt;
+&lt;td&gt;&lt;/td&gt;
+&lt;td&gt;V&lt;/td&gt;
+&lt;td&gt;&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;體(op2)&lt;/td&gt;
+&lt;td&gt;V&lt;/td&gt;
+&lt;td&gt;V&lt;/td&gt;
+&lt;td&gt;&lt;strong&gt;V&lt;/strong&gt;&lt;/td&gt;
+&lt;td&gt;&lt;strong&gt;V&lt;/strong&gt;&lt;/td&gt;
+&lt;td&gt;V&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;h2&gt;群 Group&lt;/h2&gt;
+&lt;h3&gt;群的定義&lt;/h3&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;四性質&lt;/th&gt;
+&lt;th&gt;英文&lt;/th&gt;
+&lt;th&gt;敘述&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;閉合性&lt;/td&gt;
+&lt;td&gt;Closure&lt;/td&gt;
+&lt;td&gt;運算後還在群裡&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;結合律&lt;/td&gt;
+&lt;td&gt;Associativity&lt;/td&gt;
+&lt;td&gt;運算順序無先後&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;單位元&lt;/td&gt;
+&lt;td&gt;Identity&lt;/td&gt;
+&lt;td&gt;與之運算值不變&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;逆元&lt;/td&gt;
+&lt;td&gt;Inverse&lt;/td&gt;
+&lt;td&gt;與之運算為單位元&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;對於加法群而言，通常單位元為零。&lt;/td&gt;
+&lt;td&gt;&lt;/td&gt;
+&lt;td&gt;&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;h4&gt;不符合定義者&lt;/h4&gt;
+&lt;ul&gt;
+&lt;li&gt;Z7 = {0, 1, 2, 3, 4, 5, 6} with + but no modulo
+&lt;ul&gt;
+&lt;li&gt;not closed&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;P with +
+&lt;ul&gt;
+&lt;li&gt;no identity&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;Z with −
+&lt;ul&gt;
+&lt;li&gt;not associative&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;2Z + 1 = { 2a + 1 | a $\in$ Z } with $\times$
+&lt;ul&gt;
+&lt;li&gt;no inverse&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h4&gt;性質&lt;/h4&gt;
+&lt;ol&gt;
+&lt;li&gt;唯一性
+&lt;ol&gt;
+&lt;li&gt;單位元是唯一的&lt;/li&gt;
+&lt;li&gt;逆元是唯一的（指定一個元素而言）&lt;/li&gt;
+&lt;/ol&gt;
+&lt;/li&gt;
+&lt;li&gt;逆元
+&lt;ol&gt;
+&lt;li&gt;逆元的逆元是原元素&lt;/li&gt;
+&lt;li&gt;${(a * b)^{-1} = a^{-1} * b^{-1}}$&lt;/li&gt;
+&lt;/ol&gt;
+&lt;/li&gt;
+&lt;li&gt;運算規律
+&lt;ol&gt;
+&lt;li&gt;${a * x = b \ \land \ y * a = b}$ 有唯一解&lt;/li&gt;
+&lt;li&gt;左右倍數相等 $\implies$ 自身相等 &lt;code&gt;a*b = a*c -&amp;gt; b = c; a*b = c*b -&amp;gt; a = c&lt;/code&gt;&lt;/li&gt;
+&lt;/ol&gt;
+&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h3&gt;對稱群 Symmetric Group&lt;/h3&gt;
+&lt;p&gt;&lt;strong&gt;定義&lt;/strong&gt;：對於集合$X$的對稱群，裡面的元素即$X$的所有可能排列（對射），而運算子為 $\circ$ (composition)。&lt;/p&gt;
+&lt;p&gt;對稱群的元素因為本質上是函數，所以通常以$f, g$稱之。&lt;/p&gt;
+&lt;h3&gt;阿貝爾群 Abelian Group&lt;/h3&gt;
+&lt;p&gt;&lt;strong&gt;定義&lt;/strong&gt;：阿貝爾群即具&lt;strong&gt;交換律&lt;/strong&gt;的群，即運算不分前後式。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;反例&lt;/strong&gt;：「不低於三階的對稱群」。&lt;/p&gt;
+&lt;h3&gt;循環群 Cyclic Group&lt;/h3&gt;
+&lt;p&gt;&lt;strong&gt;定義&lt;/strong&gt;：循環群指的是在群$G$中有一個元素$g$，使得$G$的所有元素都得以用「&lt;strong&gt;若干個&lt;/strong&gt;$g$連續運算」來表示：（注意，若干可以為零或負數）
+$$
+G = { g^{k} | k \in \mathbb{Z} }
+$$&lt;/p&gt;
+&lt;h3&gt;群的基數、階 Group Cardinality/Order&lt;/h3&gt;
+&lt;p&gt;&lt;strong&gt;定義&lt;/strong&gt;：The order of a group定義為群的基數，即群的元素數量。&lt;/p&gt;
+&lt;h3&gt;子群&lt;/h3&gt;
+&lt;p&gt;&lt;strong&gt;定義&lt;/strong&gt;：如果群的子集合在其運算子也符合群的定義，則稱其為一個子群。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;性質&lt;/strong&gt;：子群iff滿足&lt;strong&gt;封閉性&lt;/strong&gt;且&lt;strong&gt;有逆元&lt;/strong&gt;，則必為子群。&lt;/p&gt;
+&lt;h3&gt;陪集 Coset&lt;/h3&gt;
+&lt;p&gt;&lt;strong&gt;形式&lt;/strong&gt;：$gH, Hg, g+H, H+g$；稱為left coset跟right coset。不過若為Abelian group，則並無分別。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;性質&lt;/strong&gt;：${g_{1}H = g_{2} H \implies g_{1}^{-1} g_{2} \in H}$&lt;/p&gt;
+&lt;h3&gt;拉格朗日定理&lt;/h3&gt;
+&lt;p&gt;&lt;strong&gt;定理&lt;/strong&gt;：對於有限循環群$G$與其子群$H$，${\left| H \right|}$必為${\left| G \right|}$的因數。&lt;/p&gt;
+&lt;h4&gt;子群的指數&lt;/h4&gt;
+&lt;p&gt;$$
+\text{index of }H = \frac{\left| H \right| }{\left| G \right| }
+$$&lt;/p&gt;
+&lt;p&gt;例：對於原群$\mathbb{Z}$，$2\mathbb{Z}$的指數為2。&lt;/p&gt;
+&lt;h3&gt;元素的階&lt;/h3&gt;
+&lt;p&gt;&lt;strong&gt;定義&lt;/strong&gt;：The order of an element $g$ in group $G$，記為$\text{o}(g)$，由以下方程定義：&lt;/p&gt;
+&lt;p&gt;$$
+g^{n} = e
+$$&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;引理&lt;/strong&gt;：$\text{o}(g)$必為$\left| G \right|$的因數。&lt;/p&gt;
+&lt;h3&gt;群的結構性&lt;/h3&gt;
+&lt;h4&gt;同態 Homomorphism&lt;/h4&gt;
+&lt;p&gt;&lt;strong&gt;定義&lt;/strong&gt;：（白話）先運算後映射＝先映射後運算&lt;/p&gt;
+&lt;h4&gt;同構 Isomorphism&lt;/h4&gt;
+&lt;p&gt;&lt;strong&gt;定義&lt;/strong&gt;：如果一組同態之中，映射函數為一個&lt;strong&gt;對射&lt;/strong&gt;的關係，則稱兩群同構，記作$G \cong H$。&lt;/p&gt;
+&lt;h4&gt;單射 Injection&lt;/h4&gt;
+&lt;p&gt;一個函數滿足單射，則不會出現「相異輸入值得相同輸出」。或換句話說，輸入不同，則輸出必不同。&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;maps distinct elements of its domain to distinct elements of its codomain,&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;$$
+x_{1}\ne x_{2} \implies f(x_{1}) \ne f(x_{2}).
+$$&lt;/p&gt;
+&lt;h4&gt;滿射 Surjection&lt;/h4&gt;
+&lt;p&gt;對應域中每個元素，都能找到至少一個「來源」。&lt;/p&gt;
+&lt;p&gt;$$
+\forall y \exists x : f(x) = y.
+$$&lt;/p&gt;
+&lt;h4&gt;對射 Bijection&lt;/h4&gt;
+&lt;p&gt;對射函數，即同時滿足單射與滿射的函數。&lt;/p&gt;
+&lt;h2&gt;環 Ring&lt;/h2&gt;
+&lt;h3&gt;環的定義&lt;/h3&gt;
+&lt;ol&gt;
+&lt;li&gt;(G, +) 是阿貝爾群&lt;/li&gt;
+&lt;li&gt;$\times$ 運算有結合律&lt;/li&gt;
+&lt;li&gt;$\times$ 運算有封閉性&lt;/li&gt;
+&lt;li&gt;兩個運算元之間有分配律&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h3&gt;Ring with Identity&lt;/h3&gt;
+&lt;p&gt;即（對於第二運算）具單位元的環。&lt;/p&gt;
+&lt;h3&gt;可交換環&lt;/h3&gt;
+&lt;p&gt;即（對於第二運算）符合交換律的環。值得注意的是，可交換群稱為「阿貝爾群」，但可交換環則沒有專有名稱。&lt;/p&gt;
+&lt;h3&gt;子環&lt;/h3&gt;
+&lt;p&gt;即符合環的所有性質的子集合。&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;注：以下的環若未註記，均為具單位元之可交換環&lt;/em&gt;&lt;/p&gt;
+&lt;h3&gt;零因子 Zero Divisor&lt;/h3&gt;
+&lt;p&gt;&lt;strong&gt;定義&lt;/strong&gt;：如果有兩非零元素相乘得零，則他們兩個都稱為「零因子」。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;範例&lt;/strong&gt;：$(\mathbb{Z}_{6}, +, \times)$裡，2跟3是零因子：${2 \times 3 \equiv 0 ,( \text{mod } 6 )}$&lt;/p&gt;
+&lt;h4&gt;Integral Domain&lt;/h4&gt;
+&lt;p&gt;如果沒有零因子，則該環稱為integral domain。&lt;/p&gt;
+&lt;h3&gt;Ideal&lt;/h3&gt;
+&lt;p&gt;對於一個加法子群，若與原群任意運算完仍在自身內部，則為ideal：&lt;/p&gt;
+&lt;p&gt;$$
+a * r \in I\ \ \ \ \forall a \in I\ \ \forall r \in R
+$$&lt;/p&gt;
+&lt;p&gt;對於一個群，其ideal至少有零跟自身。&lt;/p&gt;
+&lt;h4&gt;Principal Ideal&lt;/h4&gt;
+&lt;p&gt;稱${I = aR}$為principal ideal，$a$為環$R$的元素。又記為：
+$$
+&amp;lt;a&amp;gt;\ \ := { a * r \ | \ r \in R }
+$$&lt;/p&gt;
+&lt;h4&gt;Ideal的運算&lt;/h4&gt;
+&lt;p&gt;&lt;strong&gt;限縮&lt;/strong&gt;：4Z AND 3Z = 12Z&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;擴大&lt;/strong&gt;：2Z + 3Z = Z ($\because$跟3的線性組合可以組出整個實數)&lt;/p&gt;
+&lt;h4&gt;Congruent Class&lt;/h4&gt;
+&lt;p&gt;&lt;strong&gt;Ideal Congruence&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;在原環中的兩元素$a$、$b$，如果其相減後落在ideal裡面，則稱兩元素「同餘」該ideal：&lt;/p&gt;
+&lt;p&gt;$$
+a - b \in I \implies a \equiv b ,( \text{mod } I )
+$$&lt;/p&gt;
+&lt;p&gt;$a$模$I$的同餘類，寫作$a + I$，定義如下：&lt;/p&gt;
+&lt;p&gt;$$
+a + I \ := { r \in R \ | \ r \equiv a ,( \text{mod } I )  }
+$$&lt;/p&gt;
+&lt;p&gt;值得注意的是，在原集合$R$中，同餘類$a+I$是$I$的加法[[#陪集 Coset|陪集]]。可以說congruent class跟coset的概念有所重合。&lt;/p&gt;
+&lt;h3&gt;商環 Quotient Ring&lt;/h3&gt;
+&lt;p&gt;給定一個環$R$跟ideal $I$，則$I$的所有陪集形成一個環，稱為商環：&lt;/p&gt;
+&lt;p&gt;$$
+R / I = { k_{1}+I, k_{2}+I, \dots }
+$$&lt;/p&gt;
+&lt;p&gt;並定義運算：(a+I) + (b+I) = (a+b) + I；(a+I) x (b+I) = (a x b) + I&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;範例&lt;/strong&gt;：$\mathbb{Z} / n\mathbb{Z}$同構$\mathbb{Z}_{n}$&lt;/p&gt;
+&lt;h3&gt;環的結構性&lt;/h3&gt;
+&lt;p&gt;見[[#群的結構性]]。&lt;/p&gt;
+&lt;h2&gt;體 Field&lt;/h2&gt;
+&lt;h3&gt;體的定義&lt;/h3&gt;
+&lt;p&gt;對於一個[[#環的定義|環]]，若對於所有&lt;strong&gt;非零元素&lt;/strong&gt;都有逆元，則其為體。&lt;/p&gt;
+&lt;h4&gt;體沒有Zero Divisors&lt;/h4&gt;
+&lt;p&gt;利用反證法證明：假設存在兩非零整數$a,b$相乘為零。依照體的定義，有$a^{-1}$；則列出式子&lt;/p&gt;
+&lt;p&gt;$$
+a^{-1}\cdot a\cdot b,
+$$&lt;/p&gt;
+&lt;p&gt;前兩項先相乘、後兩項先相乘，會得到$b=0$，與前提矛盾。依歸謬法得知，不存在這樣的數。$\blacksquare$&lt;/p&gt;
+&lt;h3&gt;特徵數 Characteristic Number&lt;/h3&gt;
+&lt;p&gt;&lt;strong&gt;定義&lt;/strong&gt;：在一個體之中，多少個「一」相加會等於零，那個數即為特徵數。&lt;/p&gt;
+&lt;p&gt;特徵數可以為零（如有理數、實數、複數）。&lt;/p&gt;
+&lt;p&gt;有限體$F_{p}$的特徵數必為$p$，前提是$p$為質數。&lt;/p&gt;
+&lt;p&gt;$$
+\text{ch}(F_{p}) = p
+$$&lt;/p&gt;
+&lt;h4&gt;特徵數的用處&lt;/h4&gt;
+&lt;p&gt;&lt;strong&gt;性質&lt;/strong&gt;：&lt;/p&gt;
+&lt;p&gt;$$
+(a + b)^{p^{n}} = a^{p^{n}} + b ^{p^{n}}
+$$&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;p必有因數C(p取i)，${2 \le i \le p - 1}$。&lt;/li&gt;
+&lt;li&gt;對於和的乘冪$(a+b)^{p}$，中間項在有限體中皆為零，剩下$a^{p}+b^{p}$&lt;/li&gt;
+&lt;li&gt;${(a+b)^{p^{2}}}$跟${(a+b)^{p^{n}}}$依照上述結論，便可得出本性質。&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h2&gt;Finite Field&lt;/h2&gt;
+&lt;h3&gt;多項式環&lt;/h3&gt;
+&lt;p&gt;&lt;strong&gt;定義&lt;/strong&gt;：多項式環${F[x]}$，係數的運算規則按照&lt;strong&gt;體&lt;/strong&gt;的規則走。&lt;/p&gt;
+&lt;h4&gt;Degree&lt;/h4&gt;
+&lt;p&gt;取最高項使得係數不為零，該項寫作${LT(p(x))}$，其冪次寫作${\text{deg}(p(x))}$。&lt;/p&gt;
+&lt;h4&gt;A Proposition&lt;/h4&gt;
+&lt;p&gt;&lt;strong&gt;命題&lt;/strong&gt;：對於任意非零函數，其相乘後也不為零，而且次數為兩者次數的乘積。&lt;/p&gt;
+&lt;p&gt;這個敘述的正確是基於[[#體沒有Zero Divisors]]的前提，只適用$F[x]$，如果是$R[x]$則本敘述無定論。&lt;/p&gt;
+&lt;h4&gt;Division&lt;/h4&gt;
+&lt;p&gt;$$
+a(x) = b(x)\cdot q(x) + r(x),\ \ \ \ \text{deg}(r(x)) &amp;lt; \text{deg}(b(x))
+$$&lt;/p&gt;
+</content:encoded></item><item><title>113-2 密碼學導論</title><link>https://blade520.com/posts/crypto/</link><guid isPermaLink="true">https://blade520.com/posts/crypto/</guid><pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate><content:encoded>&lt;p&gt;WIP&lt;/p&gt;
+</content:encoded></item><item><title>系統程式 Week 2</title><link>https://blade520.com/posts/system-programming/sysprog-w2/</link><guid isPermaLink="true">https://blade520.com/posts/system-programming/sysprog-w2/</guid><description>系統程式第二週：系統程式的定義、計算機架構與 SIC</description><pubDate>Mon, 21 Sep 2026 00:00:00 GMT</pubDate><content:encoded>&lt;h2&gt;Topics Today&lt;/h2&gt;
 &lt;ul&gt;
 &lt;li&gt;&lt;a href=&quot;#Definition%20of%20System%20Software&quot;&gt;Definition of System Software&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;&lt;a href=&quot;#System%20Software%20and%20Machine%20Architecture&quot;&gt;System Software and Machine Architecture&lt;/a&gt;&lt;/li&gt;
@@ -1124,7 +1420,7 @@ if __name__ == &quot;__main__&quot;:
 &lt;/code&gt;&lt;/pre&gt;
 &lt;p&gt;顯示在這裡！（如果沒有壞掉的話）👇&lt;/p&gt;
 &lt;p&gt;&lt;img src=&quot;https://img.shields.io/github/actions/workflow/status/minstrike520/blog-fuwari/deploy.yml?logo=github&amp;amp;label=deploy&quot; alt=&quot;GitHub Actions Workflow Status&quot; /&gt;&lt;/p&gt;
-</content:encoded></item><item><title>114-1 Linear Algebra - Overview</title><link>https://blade520.com/posts/linear-algebra/</link><guid isPermaLink="true">https://blade520.com/posts/linear-algebra/</guid><pubDate>Mon, 02 Feb 2026 00:00:00 GMT</pubDate><content:encoded>&lt;h1&gt;1141 Linear Algebra&lt;/h1&gt;
+</content:encoded></item><item><title>114-1 線性代數 Overview</title><link>https://blade520.com/posts/linear-algebra/</link><guid isPermaLink="true">https://blade520.com/posts/linear-algebra/</guid><pubDate>Mon, 02 Feb 2026 00:00:00 GMT</pubDate><content:encoded>&lt;h1&gt;1141 Linear Algebra&lt;/h1&gt;
 &lt;ul&gt;
 &lt;li&gt;&lt;a href=&quot;ch1/&quot;&gt;Chapter 1&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;&lt;a href=&quot;ch2/&quot;&gt;Chapter 2&lt;/a&gt;&lt;/li&gt;
@@ -1133,7 +1429,7 @@ if __name__ == &quot;__main__&quot;:
 &lt;li&gt;&lt;a href=&quot;ch5/&quot;&gt;Chapter 5&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;&lt;a href=&quot;ch6/&quot;&gt;Chapter 6&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;
-</content:encoded></item><item><title>MQTT</title><link>https://blade520.com/posts/data-communication/mqtt/</link><guid isPermaLink="true">https://blade520.com/posts/data-communication/mqtt/</guid><pubDate>Mon, 02 Feb 2026 00:00:00 GMT</pubDate><content:encoded>&lt;p&gt;&lt;a href=&quot;../&quot;&gt;課程總覽&lt;/a&gt;&lt;/p&gt;
+</content:encoded></item><item><title>114-1 資料通訊 MQTT</title><link>https://blade520.com/posts/data-communication/mqtt/</link><guid isPermaLink="true">https://blade520.com/posts/data-communication/mqtt/</guid><pubDate>Mon, 02 Feb 2026 00:00:00 GMT</pubDate><content:encoded>&lt;p&gt;&lt;a href=&quot;../&quot;&gt;課程總覽&lt;/a&gt;&lt;/p&gt;
 &lt;h2&gt;Week 3: MQTT Implementation&lt;/h2&gt;
 &lt;p&gt;&lt;img src=&quot;figure1-paste.png&quot; alt=&quot;&quot; /&gt;&lt;/p&gt;
 &lt;p&gt;&amp;lt;center&amp;gt;&amp;lt;i&amp;gt;Figure 1: some of the requests and responses specified in MQTT&amp;lt;/i&amp;gt;&amp;lt;/center&amp;gt;&lt;/p&gt;
@@ -1322,7 +1618,7 @@ The key idea of PTP is: if a PTP-supported switch has some latency, it will atta
 &lt;p&gt;指令會發起一連串互動式的提示問答，所以只要依照自己的需求選幾個選擇題就能完成驗證。&lt;/p&gt;
 &lt;pre&gt;&lt;code&gt;gh auth login
 &lt;/code&gt;&lt;/pre&gt;
-</content:encoded></item><item><title>113-2 Discrete Mathematics</title><link>https://blade520.com/posts/discrete-mathematics/</link><guid isPermaLink="true">https://blade520.com/posts/discrete-mathematics/</guid><pubDate>Wed, 28 Jan 2026 00:00:00 GMT</pubDate><content:encoded>&lt;p&gt;&lt;a href=&quot;https://sites.google.com/gapps.ntnu.edu.tw/discrete-math&quot;&gt;課程網頁&lt;/a&gt;&lt;/p&gt;
+</content:encoded></item><item><title>113-2 離散數學</title><link>https://blade520.com/posts/discrete-mathematics/</link><guid isPermaLink="true">https://blade520.com/posts/discrete-mathematics/</guid><pubDate>Wed, 28 Jan 2026 00:00:00 GMT</pubDate><content:encoded>&lt;p&gt;&lt;a href=&quot;https://sites.google.com/gapps.ntnu.edu.tw/discrete-math&quot;&gt;課程網頁&lt;/a&gt;&lt;/p&gt;
 &lt;ol&gt;
 &lt;li&gt;Logic Proof (Missing)&lt;/li&gt;
 &lt;li&gt;&lt;a href=&quot;ch2-modular-arithmetics/&quot;&gt;Modular Arithmetics&lt;/a&gt;&lt;/li&gt;
@@ -1438,14 +1734,14 @@ endif
 }
 &lt;/code&gt;&lt;/pre&gt;
 &lt;p&gt;然後，想要造成這個效果時，改使用 &lt;code&gt;vicd&lt;/code&gt; 來打開 Vifm。&lt;/p&gt;
-</content:encoded></item><item><title>Notes on Final Presentation</title><link>https://blade520.com/posts/data-communication/final/</link><guid isPermaLink="true">https://blade520.com/posts/data-communication/final/</guid><pubDate>Tue, 27 Jan 2026 00:00:00 GMT</pubDate><content:encoded>&lt;p&gt;&lt;a href=&quot;../&quot;&gt;課程總覽&lt;/a&gt;&lt;/p&gt;
+</content:encoded></item><item><title>114-1 資料通訊 Notes on Final Presentation</title><link>https://blade520.com/posts/data-communication/final/</link><guid isPermaLink="true">https://blade520.com/posts/data-communication/final/</guid><pubDate>Tue, 27 Jan 2026 00:00:00 GMT</pubDate><content:encoded>&lt;p&gt;&lt;a href=&quot;../&quot;&gt;課程總覽&lt;/a&gt;&lt;/p&gt;
 &lt;h2&gt;Paper A&lt;/h2&gt;
 &lt;p&gt;&lt;img src=&quot;IMG_20251226_212406.webp&quot; alt=&quot;&quot; /&gt;&lt;/p&gt;
 &lt;p&gt;&lt;img src=&quot;IMG_20251226_212417.webp&quot; alt=&quot;&quot; /&gt;&lt;/p&gt;
 &lt;h2&gt;Paper C&lt;/h2&gt;
 &lt;p&gt;&lt;img src=&quot;IMG_20251226_211540.webp&quot; alt=&quot;&quot; /&gt;&lt;/p&gt;
 &lt;p&gt;&lt;img src=&quot;IMG_20251226_211545.webp&quot; alt=&quot;&quot; /&gt;&lt;/p&gt;
-</content:encoded></item><item><title>Queueing Theory</title><link>https://blade520.com/posts/data-communication/queueing-theory/</link><guid isPermaLink="true">https://blade520.com/posts/data-communication/queueing-theory/</guid><pubDate>Tue, 27 Jan 2026 00:00:00 GMT</pubDate><content:encoded>&lt;p&gt;&lt;a href=&quot;../&quot;&gt;課程總覽&lt;/a&gt;&lt;/p&gt;
+</content:encoded></item><item><title>114-1 資料通訊 Queueing Theory</title><link>https://blade520.com/posts/data-communication/queueing-theory/</link><guid isPermaLink="true">https://blade520.com/posts/data-communication/queueing-theory/</guid><pubDate>Tue, 27 Jan 2026 00:00:00 GMT</pubDate><content:encoded>&lt;p&gt;&lt;a href=&quot;../&quot;&gt;課程總覽&lt;/a&gt;&lt;/p&gt;
 &lt;h1&gt;Queueing Theory&lt;/h1&gt;
 &lt;h2&gt;Week 5: The Queueing Model&lt;/h2&gt;
 &lt;ul&gt;
@@ -2738,7 +3034,7 @@ cloudflared tunnel run &amp;lt;tunnel name&amp;gt;
 &lt;li&gt;&lt;a href=&quot;queueing-theory/&quot;&gt;Queueing Theory&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;&lt;a href=&quot;final/&quot;&gt;Final Presentation Notes&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;
-</content:encoded></item><item><title>Linear Algebra Chapter 6: Orthogonality</title><link>https://blade520.com/posts/linear-algebra/ch6/</link><guid isPermaLink="true">https://blade520.com/posts/linear-algebra/ch6/</guid><pubDate>Sun, 14 Dec 2025 00:00:00 GMT</pubDate><content:encoded>&lt;p&gt;&lt;a href=&quot;../&quot;&gt;課程總覽&lt;/a&gt;&lt;/p&gt;
+</content:encoded></item><item><title>114-1 線性代數 06 Orthogonality</title><link>https://blade520.com/posts/linear-algebra/ch6/</link><guid isPermaLink="true">https://blade520.com/posts/linear-algebra/ch6/</guid><pubDate>Sun, 14 Dec 2025 00:00:00 GMT</pubDate><content:encoded>&lt;p&gt;&lt;a href=&quot;../&quot;&gt;課程總覽&lt;/a&gt;&lt;/p&gt;
 &lt;h2&gt;6.1 Geometry of Vectors&lt;/h2&gt;
 &lt;h3&gt;6.1.1 Distances&lt;/h3&gt;
 &lt;p&gt;&lt;strong&gt;DEF. norm&lt;/strong&gt;
@@ -3022,7 +3318,7 @@ $$
 A\mathbf{x} = P_{W} \mathbf{b} .
 $$&lt;/p&gt;
 &lt;h3&gt;Solutions of Least Norm&lt;/h3&gt;
-</content:encoded></item><item><title>Linear Algebra Chapter 5: Eigenvalues, Eigenvectors, and Diagonalization</title><link>https://blade520.com/posts/linear-algebra/ch5/</link><guid isPermaLink="true">https://blade520.com/posts/linear-algebra/ch5/</guid><pubDate>Wed, 03 Dec 2025 00:00:00 GMT</pubDate><content:encoded>&lt;p&gt;&lt;a href=&quot;../&quot;&gt;課程總覽&lt;/a&gt;&lt;/p&gt;
+</content:encoded></item><item><title>114-1 線性代數 05 Eigenvalues, Eigenvectors, and Diagonalization</title><link>https://blade520.com/posts/linear-algebra/ch5/</link><guid isPermaLink="true">https://blade520.com/posts/linear-algebra/ch5/</guid><pubDate>Wed, 03 Dec 2025 00:00:00 GMT</pubDate><content:encoded>&lt;p&gt;&lt;a href=&quot;../&quot;&gt;課程總覽&lt;/a&gt;&lt;/p&gt;
 &lt;h2&gt;Eigenvector&lt;/h2&gt;
 &lt;p&gt;線性運算的特徵向量 / eigenvalue of a linear operation
 $$
@@ -3125,7 +3421,7 @@ scrcpy -s localhost:5555 --max-fps=60 --video-bit-rate 2M
 	androidboot.redroid_gpu_mode=host \
 	androidboot.redroid_fps=60
 &lt;/code&gt;&lt;/pre&gt;
-</content:encoded></item><item><title>Linear Algebra Chapter 4: Subspaces and Their Properties</title><link>https://blade520.com/posts/linear-algebra/ch4/</link><guid isPermaLink="true">https://blade520.com/posts/linear-algebra/ch4/</guid><pubDate>Sun, 02 Nov 2025 00:00:00 GMT</pubDate><content:encoded>&lt;p&gt;&lt;a href=&quot;../&quot;&gt;課程總覽&lt;/a&gt;&lt;/p&gt;
+</content:encoded></item><item><title>114-1 線性代數 04 Subspaces and Their Properties</title><link>https://blade520.com/posts/linear-algebra/ch4/</link><guid isPermaLink="true">https://blade520.com/posts/linear-algebra/ch4/</guid><pubDate>Sun, 02 Nov 2025 00:00:00 GMT</pubDate><content:encoded>&lt;p&gt;&lt;a href=&quot;../&quot;&gt;課程總覽&lt;/a&gt;&lt;/p&gt;
 &lt;h2&gt;4-1 Subspaces&lt;/h2&gt;
 &lt;blockquote&gt;
 &lt;p&gt;[!Abstract] DEF. Subspace
@@ -3216,7 +3512,7 @@ or
 $$
 A = B[T]&lt;/em&gt;{\mathcal{B} } B^{-1}
 $$&lt;/p&gt;
-</content:encoded></item><item><title>Linear Algebra - Chapter 2: Matrices and Linear Transformations</title><link>https://blade520.com/posts/linear-algebra/ch2/</link><guid isPermaLink="true">https://blade520.com/posts/linear-algebra/ch2/</guid><pubDate>Tue, 21 Oct 2025 10:00:00 GMT</pubDate><content:encoded>&lt;p&gt;&lt;a href=&quot;../&quot;&gt;課程總覽&lt;/a&gt;&lt;/p&gt;
+</content:encoded></item><item><title>114-1 線性代數 02 Matrices and Linear Transformations</title><link>https://blade520.com/posts/linear-algebra/ch2/</link><guid isPermaLink="true">https://blade520.com/posts/linear-algebra/ch2/</guid><pubDate>Tue, 21 Oct 2025 10:00:00 GMT</pubDate><content:encoded>&lt;p&gt;&lt;a href=&quot;../&quot;&gt;課程總覽&lt;/a&gt;&lt;/p&gt;
 &lt;h2&gt;2-1 Matrix Multiplication&lt;/h2&gt;
 &lt;ul&gt;
 &lt;li&gt;矩陣乘法可以用 matrix-vector product 來定義。&lt;/li&gt;
@@ -3263,7 +3559,7 @@ $$
 A = [T(\mathbf{e}&lt;em&gt;{1}) T(\mathbf{e}&lt;/em&gt;{2}) \dots T(\mathbf{e}_{n})]
 $$&lt;/p&gt;
 &lt;h2&gt;2.8 Composition and Invertibility of Linear Transformations&lt;/h2&gt;
-</content:encoded></item><item><title>Linear Algebra - Chapter 3: Determinants</title><link>https://blade520.com/posts/linear-algebra/ch3/</link><guid isPermaLink="true">https://blade520.com/posts/linear-algebra/ch3/</guid><pubDate>Tue, 21 Oct 2025 00:00:00 GMT</pubDate><content:encoded>&lt;p&gt;&lt;a href=&quot;../&quot;&gt;課程總覽&lt;/a&gt;&lt;/p&gt;
+</content:encoded></item><item><title>114-1 線性代數 03 Determinants</title><link>https://blade520.com/posts/linear-algebra/ch3/</link><guid isPermaLink="true">https://blade520.com/posts/linear-algebra/ch3/</guid><pubDate>Tue, 21 Oct 2025 00:00:00 GMT</pubDate><content:encoded>&lt;p&gt;&lt;a href=&quot;../&quot;&gt;課程總覽&lt;/a&gt;&lt;/p&gt;
 &lt;h2&gt;3-1 Cofactors&lt;/h2&gt;
 &lt;h3&gt;Motivation: Determinants in 2x2 Matrices&lt;/h3&gt;
 &lt;p&gt;$$
@@ -3410,7 +3706,7 @@ $$
 $$
 u_{i} = \frac{\det A}{\det M_{i}} \ \blacksquare
 $$&lt;/p&gt;
-</content:encoded></item><item><title>Linear Algebra - Chapter 1: Matrices and Linear Transformations</title><link>https://blade520.com/posts/linear-algebra/ch1/</link><guid isPermaLink="true">https://blade520.com/posts/linear-algebra/ch1/</guid><pubDate>Tue, 07 Oct 2025 00:00:00 GMT</pubDate><content:encoded>&lt;p&gt;&lt;a href=&quot;../&quot;&gt;課程總覽&lt;/a&gt;&lt;/p&gt;
+</content:encoded></item><item><title>114-1 線性代數 01 Matrices and Linear Transformations</title><link>https://blade520.com/posts/linear-algebra/ch1/</link><guid isPermaLink="true">https://blade520.com/posts/linear-algebra/ch1/</guid><pubDate>Tue, 07 Oct 2025 00:00:00 GMT</pubDate><content:encoded>&lt;p&gt;&lt;a href=&quot;../&quot;&gt;課程總覽&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;註：本文中行＝row，列＝column。&lt;/p&gt;
 &lt;h2&gt;1.1 Matrices&lt;/h2&gt;
 &lt;p&gt;&lt;strong&gt;SPEC.&lt;/strong&gt; Matrix
@@ -3565,7 +3861,7 @@ Errors occurred, no packages were upgraded.
 pacman -Syu linux-firmware
 &lt;/code&gt;&lt;/pre&gt;
 &lt;p&gt;就好了。相當於把這個套件移除再重新安裝，便可以解決這個問題。&lt;/p&gt;
-</content:encoded></item><item><title>07 Binary Relations</title><link>https://blade520.com/posts/discrete-mathematics/ch7-binary-relations/</link><guid isPermaLink="true">https://blade520.com/posts/discrete-mathematics/ch7-binary-relations/</guid><pubDate>Fri, 06 Jun 2025 00:00:00 GMT</pubDate><content:encoded>&lt;p&gt;&lt;a href=&quot;../&quot;&gt;課程總覽&lt;/a&gt;&lt;/p&gt;
+</content:encoded></item><item><title>113-2 離散數學 07 Binary Relations</title><link>https://blade520.com/posts/discrete-mathematics/ch7-binary-relations/</link><guid isPermaLink="true">https://blade520.com/posts/discrete-mathematics/ch7-binary-relations/</guid><pubDate>Fri, 06 Jun 2025 00:00:00 GMT</pubDate><content:encoded>&lt;p&gt;&lt;a href=&quot;../&quot;&gt;課程總覽&lt;/a&gt;&lt;/p&gt;
 &lt;h3&gt;Cartesian Product&lt;/h3&gt;
 &lt;p&gt;Definition.
 Cartesian Product
@@ -3660,7 +3956,7 @@ Total Order:&lt;/p&gt;
 &lt;/ul&gt;
 &lt;p&gt;Proposition.
 Maximum size of an antichain &amp;amp; minimum number of chains&lt;/p&gt;
-</content:encoded></item><item><title>06 Set And Functions</title><link>https://blade520.com/posts/discrete-mathematics/ch6-set-and-functions/</link><guid isPermaLink="true">https://blade520.com/posts/discrete-mathematics/ch6-set-and-functions/</guid><pubDate>Fri, 06 Jun 2025 00:00:00 GMT</pubDate><content:encoded>&lt;p&gt;&lt;a href=&quot;../&quot;&gt;課程總覽&lt;/a&gt;&lt;/p&gt;
+</content:encoded></item><item><title>113-2 離散數學 06 Set And Functions</title><link>https://blade520.com/posts/discrete-mathematics/ch6-set-and-functions/</link><guid isPermaLink="true">https://blade520.com/posts/discrete-mathematics/ch6-set-and-functions/</guid><pubDate>Fri, 06 Jun 2025 00:00:00 GMT</pubDate><content:encoded>&lt;p&gt;&lt;a href=&quot;../&quot;&gt;課程總覽&lt;/a&gt;&lt;/p&gt;
 &lt;h3&gt;Cardinality&lt;/h3&gt;
 &lt;p&gt;Notation.
 $$
@@ -3781,7 +4077,7 @@ Schroder-Bernstein
 $$
 \left| A \right| \le \left| B \right| \land \left| B \right| \le \left| A \right|  \implies \left| A \right|  = \left| B \right| .
 $$&lt;/p&gt;
-</content:encoded></item><item><title>08 Basics of Graph</title><link>https://blade520.com/posts/discrete-mathematics/ch8-graph/</link><guid isPermaLink="true">https://blade520.com/posts/discrete-mathematics/ch8-graph/</guid><pubDate>Tue, 03 Jun 2025 00:00:00 GMT</pubDate><content:encoded>&lt;p&gt;&lt;a href=&quot;../&quot;&gt;課程總覽&lt;/a&gt;&lt;/p&gt;
+</content:encoded></item><item><title>113-2 離散數學 08 Basics of Graph</title><link>https://blade520.com/posts/discrete-mathematics/ch8-graph/</link><guid isPermaLink="true">https://blade520.com/posts/discrete-mathematics/ch8-graph/</guid><pubDate>Tue, 03 Jun 2025 00:00:00 GMT</pubDate><content:encoded>&lt;p&gt;&lt;a href=&quot;../&quot;&gt;課程總覽&lt;/a&gt;&lt;/p&gt;
 &lt;h2&gt;Hall&apos;s Condition&lt;/h2&gt;
 &lt;p&gt;$$
 v_{1} \to v_{2} \implies \forall A \subseteq v_{1},\ \left| N(A) \right| \ge \left| A \right|
@@ -3791,7 +4087,7 @@ $$&lt;/p&gt;
 &lt;li&gt;Case I: For all nonempty $A$: $\left| A \right| &amp;lt; \left| N(A) \right|$&lt;/li&gt;
 &lt;li&gt;Case II: There exists a nonempty $A$: $\left| A \right| = \left| N(A) \right|$&lt;/li&gt;
 &lt;/ul&gt;
-</content:encoded></item><item><title>05 Counting</title><link>https://blade520.com/posts/discrete-mathematics/ch5-counting/</link><guid isPermaLink="true">https://blade520.com/posts/discrete-mathematics/ch5-counting/</guid><pubDate>Mon, 14 Apr 2025 00:00:00 GMT</pubDate><content:encoded>&lt;p&gt;&lt;a href=&quot;../&quot;&gt;課程總覽&lt;/a&gt;&lt;/p&gt;
+</content:encoded></item><item><title>113-2 離散數學 05 Counting</title><link>https://blade520.com/posts/discrete-mathematics/ch5-counting/</link><guid isPermaLink="true">https://blade520.com/posts/discrete-mathematics/ch5-counting/</guid><pubDate>Mon, 14 Apr 2025 00:00:00 GMT</pubDate><content:encoded>&lt;p&gt;&lt;a href=&quot;../&quot;&gt;課程總覽&lt;/a&gt;&lt;/p&gt;
 &lt;h2&gt;Permutations&lt;/h2&gt;
 &lt;ul&gt;
 &lt;li&gt;動機：想要知道程式需要跑多久&lt;/li&gt;
@@ -3831,7 +4127,7 @@ $$&lt;/p&gt;
 取$k$個東西，可以二分為「第一個取」跟「第一個不取」兩種情況。第一個情況中，你還需要取$k-1$個東西；第二個情況則還需要取$k$個。&lt;/p&gt;
 &lt;h3&gt;證明&lt;/h3&gt;
 &lt;p&gt;&lt;img src=&quot;dm-proof.png&quot; alt=&quot;&quot; /&gt;&lt;/p&gt;
-</content:encoded></item><item><title>02 Modular Arithmetics</title><link>https://blade520.com/posts/discrete-mathematics/ch2-modular-arithmetics/</link><guid isPermaLink="true">https://blade520.com/posts/discrete-mathematics/ch2-modular-arithmetics/</guid><pubDate>Thu, 10 Apr 2025 00:00:00 GMT</pubDate><content:encoded>&lt;p&gt;&lt;a href=&quot;../&quot;&gt;課程總覽&lt;/a&gt;&lt;/p&gt;
+</content:encoded></item><item><title>113-2 離散數學 02 Modular Arithmetics</title><link>https://blade520.com/posts/discrete-mathematics/ch2-modular-arithmetics/</link><guid isPermaLink="true">https://blade520.com/posts/discrete-mathematics/ch2-modular-arithmetics/</guid><pubDate>Thu, 10 Apr 2025 00:00:00 GMT</pubDate><content:encoded>&lt;p&gt;&lt;a href=&quot;../&quot;&gt;課程總覽&lt;/a&gt;&lt;/p&gt;
 &lt;h1&gt;Congruence&lt;/h1&gt;
 &lt;p&gt;同餘是數論中很重要的一環。同餘關係的使用，代表我們討論的數學不再僅限整數、實數等無限長的域，而討論一個會「循環」的域。這一點在計算機中尤其重要。現代計算機的本質是位元操作，其在實際上總是只能代表「有限」的數字，這體現在「溢位」這個現象，而同餘關係很適合用來為這樣的系統建模。〔個人心得〕&lt;/p&gt;
 &lt;h2&gt;Compatibilities towards Basic Arithmetic&lt;/h2&gt;
@@ -4106,7 +4402,7 @@ $$
 &lt;blockquote&gt;
 &lt;p&gt;$M_{j}=0$的說明旨在提示$x$的其他所有加法項都會「消去」，只剩下第$i$項。&lt;/p&gt;
 &lt;/blockquote&gt;
-</content:encoded></item><item><title>03 Mathematical Induction</title><link>https://blade520.com/posts/discrete-mathematics/ch3-induction/</link><guid isPermaLink="true">https://blade520.com/posts/discrete-mathematics/ch3-induction/</guid><pubDate>Mon, 07 Apr 2025 00:00:00 GMT</pubDate><content:encoded>&lt;p&gt;&lt;a href=&quot;../&quot;&gt;課程總覽&lt;/a&gt;&lt;/p&gt;
+</content:encoded></item><item><title>113-2 離散數學 03 Mathematical Induction</title><link>https://blade520.com/posts/discrete-mathematics/ch3-induction/</link><guid isPermaLink="true">https://blade520.com/posts/discrete-mathematics/ch3-induction/</guid><pubDate>Mon, 07 Apr 2025 00:00:00 GMT</pubDate><content:encoded>&lt;p&gt;&lt;a href=&quot;../&quot;&gt;課程總覽&lt;/a&gt;&lt;/p&gt;
 &lt;h1&gt;Euclidean Algorithm&lt;/h1&gt;
 &lt;h2&gt;Basic Recurrence&lt;/h2&gt;
 &lt;p&gt;$$
