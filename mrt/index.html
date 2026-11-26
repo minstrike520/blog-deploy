@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>台北捷運車廂跑馬燈模擬器 | Taipei MRT LED Simulator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Title Header -->
+        <header class="app-header">
+            <h1>台北捷運跑馬燈模擬器 <span>Taipei MRT LED Simulator</span></h1>
+            <div class="header-actions" style="display: flex; gap: 12px; align-items: center;">
+                <button class="btn btn-secondary" id="btnFullscreen" style="padding: 6px 12px; font-size: 13px; cursor: pointer;">🖥️ 全螢幕模式 Fullscreen</button>
+                <div class="badge red-line-badge">淡水信義線 Tamsui-Xinyi Line</div>
+            </div>
+        </header>
+
+        <!-- Main LED Canvas Screen (No cabinet frame wrappers) -->
+        <section class="led-section">
+            <div class="led-display-container">
+                <canvas id="ledCanvas" width="960" height="80"></canvas>
+            </div>
+        </section>
+
+        <!-- Dynamic Tamsui-Xinyi Route Map -->
+        <section class="route-map-section">
+            <div class="route-map-card">
+                <h3>路線到站狀態 Route Indicator Map</h3>
+                <div class="route-map-wrapper" id="routeMapWrapper">
+                    <div class="route-line"></div>
+                    <div class="route-stations-container" id="routeStationsContainer">
+                        <!-- Dynamically filled by JS -->
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Control Dashboard Grid -->
+        <main class="dashboard-controls">
+            <!-- Train States and Direction -->
+            <div class="control-card states-card">
+                <h3><span class="icon">🚆</span> 列車發車控制 Train Dispatch</h3>
+                
+                <div class="input-group">
+                    <label>行駛狀態 Status</label>
+                    <div class="btn-group-horizontal">
+                        <button class="btn state-btn active" data-state="RUNNING">路途中 (Running)</button>
+                        <button class="btn state-btn" data-state="ARRIVED">抵達 (Arrived)</button>
+                    </div>
+                </div>
+
+                <div class="input-group">
+                    <label>運行方向 Direction</label>
+                    <div class="btn-group-horizontal">
+                        <button class="btn direction-btn active" data-direction="0">順行 (Inbound/Forward)</button>
+                        <button class="btn direction-btn" data-direction="1">逆行 (Outbound/Reverse)</button>
+                    </div>
+                </div>
+
+                <div class="input-group">
+                    <label for="destinationSelect">目前開往 Bound For</label>
+                    <select id="destinationSelect" class="form-select">
+                        <!-- Dynamically filled by JS -->
+                    </select>
+                </div>
+                
+                <div class="divider"></div>
+                
+                <div class="input-group">
+                    <label>選擇目前車站 Current Station</label>
+                    <div class="station-grid" id="stationGrid">
+                        <!-- Dynamically populated station buttons -->
+                    </div>
+                </div>
+            </div>
+
+            <!-- Custom Editors & Settings -->
+            <div class="control-card settings-card">
+                <h3><span class="icon">⚙️</span> 系統顯示設定 System Settings</h3>
+                
+                <div class="settings-grid">
+                    <!-- Color Swatches -->
+                    <div class="input-group">
+                        <label>自訂色票 Colors</label>
+                        <div class="color-pickers-row">
+                            <div class="color-picker-item">
+                                <span class="color-label">線路</span>
+                                <input type="color" id="colorLine" value="#e30022">
+                            </div>
+                            <div class="color-picker-item">
+                                <span class="color-label">文字</span>
+                                <input type="color" id="colorText" value="#ff8c00">
+                            </div>
+                            <div class="color-picker-item">
+                                <span class="color-label">箭頭</span>
+                                <input type="color" id="colorArrow" value="#00e600">
+                            </div>
+                            <div class="color-picker-item">
+                                <span class="color-label">左標</span>
+                                <input type="color" id="colorLeft" value="#00e600">
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Route Information -->
+                    <div class="input-group">
+                        <label>路線資訊 Route Info</label>
+                        <div class="input-row">
+                            <input type="text" id="routeCode" placeholder="代號 (e.g. R)" style="width: 30%;">
+                            <input type="text" id="routeZh" placeholder="中文全名" style="width: 70%;">
+                        </div>
+                        <input type="text" id="routeEn" placeholder="英文全名" style="margin-top: 5px;">
+                    </div>
+                </div>
+
+                <div class="divider"></div>
+
+                <!-- Display Config -->
+                <div class="settings-grid">
+                    <div class="input-group">
+                        <label>顯示秒數 Display Duration (s)</label>
+                        <div class="seconds-config-row">
+                            <div class="sec-input">
+                                <span>路線</span>
+                                <input type="number" id="secRoute" min="1" max="10" step="0.5" value="3.0">
+                            </div>
+                            <div class="sec-input">
+                                <span>站名中</span>
+                                <input type="number" id="secStationZh" min="1" max="10" step="0.5" value="3.0">
+                            </div>
+                            <div class="sec-input">
+                                <span>站名英</span>
+                                <input type="number" id="secStationEn" min="1" max="10" step="0.5" value="3.0">
+                            </div>
+                            <div class="sec-input">
+                                <span>轉乘停留</span>
+                                <input type="number" id="secTransferHold" min="1" max="10" step="0.5" value="2.5">
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="input-group">
+                        <label for="speedSlider">滾動速度 Speed (px/frame)</label>
+                        <div class="slider-wrapper">
+                            <input type="range" id="speedSlider" min="0.5" max="3.0" step="0.1" value="1.5">
+                            <span id="speedValue">1.5 px</span>
+                        </div>
+                    </div>
+
+                    <div class="input-group">
+                        <label for="leftLabelMode">左標顯示模式 Left Indicator</label>
+                        <select id="leftLabelMode" class="form-select">
+                            <option value="time">時間 (HH:mm)</option>
+                            <option value="door">開門指示 (本側開門 / Exit this side / 開門動畫)</option>
+                        </select>
+                    </div>
+
+                    <div class="input-group">
+                        <label for="panelWidth">面板總寬度 Panel Width (LED)</label>
+                        <input type="number" id="panelWidth" min="128" max="512" step="8" value="192">
+                    </div>
+                </div>
+
+                <div class="divider"></div>
+
+                <!-- Config Actions -->
+                <div class="config-actions">
+                    <button class="btn btn-secondary" id="btnResetConfig">載入預設</button>
+                    <button class="btn btn-secondary" id="btnSaveCookie">儲存到 Cookie</button>
+                    <button class="btn btn-secondary" id="btnExportJson">匯出 JSON</button>
+                    <label class="btn btn-secondary file-upload-label" for="btnImportJson">
+                        匯入 JSON
+                        <input type="file" id="btnImportJson" accept=".json" style="display: none;">
+                    </label>
+                </div>
+            </div>
+        </main>
+
+        <!-- Station Manager Table -->
+        <section class="station-manager-section">
+            <div class="control-card station-manager-card">
+                <h3><span class="icon">📋</span> 車站資訊管理 Station Manager</h3>
+                <div class="table-wrapper">
+                    <table class="station-table" id="stationTable">
+                        <thead>
+                            <tr>
+                                <th width="10%">編號</th>
+                                <th width="18%">中文站名</th>
+                                <th width="22%">英文站名</th>
+                                <th width="20%">換乘訊息 (中)</th>
+                                <th width="20%">換乘訊息 (英)</th>
+                                <th width="10%">開門方向</th>
+                                <th width="10%">操作</th>
+                            </tr>
+                        </thead>
+                        <tbody id="stationTableBody">
+                            <!-- Dynamically generated station rows -->
+                        </tbody>
+                    </table>
+                </div>
+                <div class="table-actions">
+                    <button class="btn btn-primary" id="btnAddStation">＋ 新增車站 Add Station</button>
+                </div>
+            </div>
+        </section>
+
+        <footer class="app-footer">
+            <p>台北捷運車廂內跑馬燈模擬器 - 採用 HTML5 Canvas & Cubic 11 字型開發</p>
+        </footer>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
