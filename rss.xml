@@ -1,4 +1,85 @@
-<?xml version="1.0" encoding="UTF-8"?><rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>Blade&apos;s Blog</title><description>Welcome :D</description><link>https://blade520.com/</link><language>zh_TW</language><item><title>113-2 密碼學導論 Abstract Algebra</title><link>https://blade520.com/posts/crypto/abstract-algebra/</link><guid isPermaLink="true">https://blade520.com/posts/crypto/abstract-algebra/</guid><pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate><content:encoded>&lt;h2&gt;群環體比較&lt;/h2&gt;
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>Blade&apos;s Blog</title><description>Welcome :D</description><link>https://blade520.com/</link><language>zh_TW</language><item><title>部落格文章（與他們的產地）</title><link>https://blade520.com/posts/blogging-meta/</link><guid isPermaLink="true">https://blade520.com/posts/blogging-meta/</guid><description>轉眼之間，距離上一次在部落格發布非技術性文章已經是三個月前了......。在這之間，也是有些零星的點子，但頂多是記個短短的筆記，而更多的是任其消失在茫茫（？）腦海中。時間一長，連之前建立起來瀏覽部落格的習慣都漸漸變淡了。...</description><pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate><content:encoded>&lt;blockquote&gt;
+&lt;p&gt;這是我在「&lt;a href=&quot;https://blogblog.club/party/&quot;&gt;BlogBlog 同樂會 - 2026 年 11 月&lt;/a&gt;」的投稿文章。本月主題是「&lt;a href=&quot;https://blog.giveanornot.com/blogblogparty-blog-posts&quot;&gt;部落格文章（與他們的產地）&lt;/a&gt;」，由 &lt;a href=&quot;https://blog.giveanornot.com/&quot;&gt;資工小廢物 - JN&lt;/a&gt; 主持。如果你有自己的部落格，歡迎一起來參加！&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;h2&gt;前言&lt;/h2&gt;
+&lt;p&gt;轉眼之間，距離上一次在部落格發布非技術性文章已經是三個月前了......。在這之間，也是有些零星的點子，但頂多是記個短短的筆記，而更多的是任其消失在茫茫（？）腦海中。時間一長，連之前建立起來瀏覽部落格的習慣都漸漸變淡了。&lt;/p&gt;
+&lt;p&gt;直到最近，竟然神奇地因為部落格而認識了一位大學同系的學長...！我們之前就有見過面，不過本來並不熟悉。據（我的印象中）學長所說，他是看到我的文章之後，，我之前蒐集了那麼多系上同學（幾乎全部斷更）的部落格，竟然沒發現這一位的 T.T）&lt;/p&gt;
+&lt;p&gt;從來沒有想過我的「以文會友」時刻，竟然會在我自認為我的部落格還不成氣候，而且還荒廢多時的時候出現！&lt;/p&gt;
+&lt;p&gt;於是，我又開始重新對寫部落格感興趣了。&lt;/p&gt;
+&lt;p&gt;與此同時，很巧的是本月份的 &lt;a href=&quot;https://blogblog.club&quot;&gt;BlogBlog 同樂會&lt;/a&gt; 本月的主題是「&lt;a href=&quot;https://blog.giveanornot.com/blogblogparty-blog-posts/&quot;&gt;部落格文章（與他們的產地）&lt;/a&gt;」，同樂會的大家都在分享自己寫部落格的心路歷程，對於這個準備回坑的我而言無疑是莫大的鼓勵！而且，我正好也可以藉此來整理一下部落格之於我到底是什麼存在。&lt;/p&gt;
+&lt;p&gt;（此外，我也很喜歡寫這種以&lt;a href=&quot;https://zh.wikipedia.org/zh-tw/%E5%85%83%E7%90%86%E8%AB%96&quot;&gt;後設&lt;/a&gt; 的角度探討事情的文章。）&lt;/p&gt;
+&lt;h2&gt;初心&lt;/h2&gt;
+&lt;p&gt;一開始會萌生「想寫部落格」的想法，某一部份在我心裡跟「想寫日記」的概念有點像。&lt;/p&gt;
+&lt;p&gt;我曾經有一段時間保有每天寫日記的習慣。雖然不是每天都很認真寫，但幾乎沒中斷，持續了一年有餘。對我來說，日記就有點像是一種自證預言：因為我每天的日記都要有東西好寫，所以不要侷限自己的感覺跟想法，至少每天也要在一個小地方有一點感觸。&lt;/p&gt;
+&lt;p&gt;真要說開始著手打造自己的部落格，這就要說到我身為資工系的自我認同了。聽說，資訊高手可能都在網路的某個角落經營著部落格，放上自己的技術筆記。我默默有著這種印象，因此對部落格產生了一種憧憬。在去年某月，我終於下定決心：一定要搓一個屬於我的部落格出來！&lt;/p&gt;
+&lt;p&gt;在我認真開始研究要做部落格時，我決定做一點「市場調查」，看看別人都怎麼經營部落格。專門產出技術內容的人當然不在少數，不過與此同時，我也注意到有另外一種部落格經營者：他們可能也放筆記，但更多的是產出一些對於自己、他人、事物或環境的思考。&lt;/p&gt;
+&lt;p&gt;尤其是 &lt;a href=&quot;https://wiwi.blog&quot;&gt;Wiwi&lt;/a&gt;，他更是花了很多文章探討撰寫部落格、擁有個人網站的好處，以及經營部落格作為一種逃離社群平台的手段等等。這些文章對我潛移默化地產生影響，改變了我對於部落格的想像。&lt;/p&gt;
+&lt;p&gt;我開始閱讀更多這種以散文為主軸的部落格，也嘗試把本來只會丟在日記的題材寫成一篇可以公開發表的文章。&lt;/p&gt;
+&lt;h2&gt;環境&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;有時候回家或回宿舍，靈感一來而且有空的ㄇ時候，就會坐到書桌（也是電腦桌）前寫。大半夜睡不著時，本來沒靈感，為了耗時間而寫的情形也有過。不過大多數都沒有發出來。總的來說，大多都是晚上在寫。
+&lt;ul&gt;
+&lt;li&gt;好像也有在咖啡廳或圖書館寫過。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;每次寫部落格，有靈感時，寫著寫著時間就這樣飛速地過。沒有靈感時，就會開始分心做別的事，要是一直沒想法，文章就這樣留在筆記區生灰塵了。（也許我該檢討一下，這樣的行為是不是導致我的筆記品質越來越低）&lt;/li&gt;
+&lt;li&gt;一篇文章如果沒有難產，我最多花費大約三到四個小時。或者反過來說，超過這個時間，如果題材不是特別重要，我也堅持不下去。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;工具&lt;/h2&gt;
+&lt;h3&gt;編輯&lt;/h3&gt;
+&lt;p&gt;我使用 Obsidian 來撰寫跟編輯部落格的內容。&lt;/p&gt;
+&lt;p&gt;因為平常用的是 Linux 跟 macOS，這兩個系統都有軟連結（soft link）功能，我會習慣把部落格 repo 放在開發用資料夾（像是 &lt;code&gt;~/Development/blog/&lt;/code&gt;），然後把裡面放 markdown 的資料夾用軟連結連到筆記庫（vault）資料夾底下（像是 &lt;code&gt;~/Vault/links/blog/&lt;/code&gt; &lt;code&gt;-&amp;gt;&lt;/code&gt; &lt;code&gt;~/Development/blog/src/content&lt;/code&gt;）。&lt;/p&gt;
+&lt;p&gt;不過這是因應我的檔案整理習慣（癖好）而生的奇怪結構，實際上把整個 blog repo 都放在 vault 資料夾，甚至用 Obsidian 打開那個 repo 也都是行得通的的。&lt;/p&gt;
+&lt;hr /&gt;
+&lt;p&gt;Obsidian 有什麼優點，如果有在關注生產力或筆記軟體的朋友應該不陌生，就算不熟悉也很容易查詢相關資訊，在此只講對我最有用的部份。&lt;/p&gt;
+&lt;p&gt;首先，Obsidian 原生支援 Markdown Front Matter 格式。&lt;/p&gt;
+&lt;p&gt;Front Matter 使用 YAML 語法，寫在 Markdown 檔案的最開頭，在 Astro 裡面用來放一些頁面生成必要的資訊，比如在 &lt;a href=&quot;https://fuwari.vercel.app/posts/guide/&quot;&gt;Fuwari 的官網&lt;/a&gt; 就列出了一篇貼文的 front matter：&lt;/p&gt;
+&lt;pre&gt;&lt;code&gt;---
+title: My First Blog Post
+published: 2023-09-09
+description: This is the first post of my new Astro blog.
+image: ./cover.jpg
+tags: [Foo, Bar]
+category: Front-end
+draft: false
+---
+&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;這些東西平常的話可能要手動複製，或者運用編輯器的巨集功能來生成。而 Obsidian 不僅有巨集功能，還可以把他用圖形化的表格顯示出來，而不只是純文字的 YAML。&lt;/p&gt;
+&lt;p&gt;而且，他會即時把 markdown 渲染為對應的樣式。&lt;/p&gt;
+&lt;p&gt;雖然像是 HackMD 已經可以把畫面左右切割，把左側的 markdown 即時渲染在右邊，但是 Obsidian 的作法是，當你直接打出 &lt;code&gt;# &lt;/code&gt; 時，他會立刻在那一行顯示為標題字體。&lt;/p&gt;
+&lt;p&gt;以上兩點，比起 graph view、標籤系統、反向連結等常常聽到 Obsidian 用戶在炫耀的都樸素得多。但光是這兩點，就足以讓我一直使用了。（當然，類似的系統可能還有很多，不過對我來說 Obsidian 已經「夠用」。）&lt;/p&gt;
+&lt;p&gt;（其實還有第三點：&lt;a href=&quot;https://github.com/artisticat1/obsidian-latex-suite&quot;&gt;Latex Suite&lt;/a&gt; 插件讓我寫數學式子可以寫超快，不過那個就比較像是筆記方面的話題，以後有機會再寫吧）&lt;/p&gt;
+&lt;h3&gt;生成與部署&lt;/h3&gt;
+&lt;p&gt;我是用 &lt;a href=&quot;https://github.com/saicaca/fuwari&quot;&gt;Furari&lt;/a&gt; 這個 Astro 模板來生成部落格網頁，然後用 GitHub Page 來部署。&lt;/p&gt;
+&lt;p&gt;稍微介紹一下：&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Astro 是一個靜態網站框架，可以把 Markdown 編譯為 HTML/CSS/JavaScript。&lt;/li&gt;
+&lt;li&gt;GitHub Page 是 GitHub 提供的靜態網頁託管方案，有兩種託管方式：
+&lt;ul&gt;
+&lt;li&gt;Deploy From a Branch 是直接在一個 repo 放置 HTML 檔案，GitHub 就會直接把 repo 裡面的程式碼發布為網站。（&lt;em&gt;這是我現在使用的方法。&lt;/em&gt;）&lt;/li&gt;
+&lt;li&gt;GitHub Actions 是透過自訂 workflow，讓 GitHub 幫忙執行編譯指令，再把編譯好的靜態網站發布出去。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;我本來是用 GitHub Action 的。但是每次編譯都要一兩分鐘，看著 repo 頁面顯示編譯進度的圖案一直轉圈圈，我看得好煩躁！在修改 Astro 相關的 code 時又更麻煩，有時候本地跑 dev server 沒問題，倒是部署就失敗了......。綜合以上兩點，我近期決定自己開一個新的 repo 把編譯出來的 HTML 直接用 Deploy From a Branch 公佈。這樣一來，本地執行一個 server（比如執行 &lt;code&gt;python3 -m http.server&lt;/code&gt;）就可以直接看看編譯結果，而且絕對跟 deploy 上去的沒有差別。&lt;/p&gt;
+&lt;h2&gt;內容&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;自我省思： &lt;a href=&quot;/posts/do-it-planned-anyway/&quot;&gt;Do It (Planned) Anyway&lt;/a&gt; &lt;a href=&quot;/posts/life-energy/&quot;&gt;生活的動力&lt;/a&gt; &lt;a href=&quot;/posts/what-to-do/&quot;&gt;該做什麼&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;技術心得： &lt;a href=&quot;/posts/zed-ime-support/&quot;&gt;Zed 輸入法細節&lt;/a&gt; &lt;a href=&quot;/posts/hexo-play/&quot;&gt;Hexo 與部落格&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;其實我一直想寫點議題討論性質的文章，比如性別、語言、公共議題甚至政治，但是一來本人學藝不精，寫出來的東西總覺得水準不夠好，二來涉及立場的東西一旦寫下去，萬一讀者立場不同，恐怕他與我的文章之間，那怕是其他政治無關的內容，也產生隔閡。&lt;/p&gt;
+&lt;h2&gt;改變&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;寫部落格對我來說有個很大的好處，就是我會戒掉「不一次把文字記錄做清楚」的壞習慣。雖然我在各種事情都勤作筆記，但是筆記品質良莠不齊，回頭複習時效益很差。而部落格是要給人看的，要是不把話說清楚而導致別人看不懂，就傳達意思的角度而言，簡直是白寫了！部落格「公之於眾」的性質，可以鞭策我清楚表達。&lt;/li&gt;
+&lt;li&gt;如 &lt;a href=&quot;#%E5%89%8D%E8%A8%80&quot;&gt;#前言&lt;/a&gt; 所述，我因為部落格而認識了原本不太熟悉的人。繼續寫下去，也許還有這樣的機會也說不定呢？&lt;/li&gt;
+&lt;li&gt;&lt;s&gt;其他平台的自介再也不缺東西寫了&lt;/s&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;後記&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;我是截稿日當天才決定要來寫的。寫的時候已經晚上十點了，看到截止時間是 23:59 感覺很熱血，寫到 23:45 才發現，竟然是 UTC-12......。查了一下，原來這個時區又叫做 &lt;a href=&quot;https://zh.wikipedia.org/wiki/AoE%E6%97%B6%E9%97%B4&quot;&gt;Anywhere on Earth(AoE)&lt;/a&gt; ，是用在國際徵件上以示公平的作法。&lt;/li&gt;
+&lt;li&gt;總覺得我在寫文章時好像習慣把事情誇大地講了...&lt;/li&gt;
+&lt;/ul&gt;
+</content:encoded></item><item><title>113-2 密碼學導論 Abstract Algebra</title><link>https://blade520.com/posts/crypto/abstract-algebra/</link><guid isPermaLink="true">https://blade520.com/posts/crypto/abstract-algebra/</guid><pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate><content:encoded>&lt;h2&gt;群環體比較&lt;/h2&gt;
 &lt;ul&gt;
 &lt;li&gt;群：閉合、結合、單位、逆元&lt;/li&gt;
 &lt;li&gt;阿貝爾群：（群）＋交換律&lt;/li&gt;
